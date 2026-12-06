@@ -144,6 +144,7 @@
 ## Big Data
 - [mapreduce-patterns](https://highlyscalable.wordpress.com/2012/02/01/mapreduce-patterns) - Map-reduce patterns.
 - [streaming-realtime-analytics](https://iwringer.wordpress.com/2015/08/03/patterns-for-streaming-realtime-analytics) - 13 Stream Processing Patterns for building Streaming and Realtime Applications.
+- [SpecStream](https://specstream.ai/data) - Live web data engine with 922M+ public entity records, structured datasets, and Web Search / Extract APIs.
 
 ## Machine Learning
 - [distributed-ml-patterns](https://github.com/terrytangyuan/distributed-ml-patterns) - Distributed machine learning system patterns.
